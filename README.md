@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="Educare4u Timesheet: Turn a month of Google Calendar lessons into a tutoring-centre timesheet (single-file HTML, no dependencies)" width="100%"></p>
+
 # Educare4u Timesheet
 
 Single-file tool (`index.html`) that turns a month of Google Calendar lessons into the Educare4u timesheet. No install and no build step. Open the file in a browser; it works offline apart from the brand fonts.
@@ -32,3 +34,18 @@ node --test tests/core.test.mjs
 ```
 
 Covers parsing, merging, rules, flags and the TSV output against the August 2026 timesheet ($752.50 once the 28 Aug IA lesson is edited to 2–5pm). The .xlsx writer depends on browser APIs, so it isn't covered by the Node tests. It was checked by filling an Excel-made replica template in headless Edge and reopening the result in Excel.
+
+## Stack
+
+- Single-file HTML + vanilla JavaScript, no dependencies and no build step
+- Works offline once loaded; private settings stay in `private-config.js` (git-ignored, see `private-config.example.js`)
+- Tests: `node --test tests/core.test.mjs`
+
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
+## License
+
+This project is dual licensed.
+
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
