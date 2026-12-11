@@ -2,3 +2,5 @@
 private-config.js
 # Legacy React version (contains the original roster); superseded by index.html
 timesheet-generator.jsx
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
