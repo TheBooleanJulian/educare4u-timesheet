@@ -14,6 +14,12 @@ Single-file tool (`index.html`) that turns a month of Google Calendar lessons in
 
 Rates, billing rules and public holidays live under **Settings**. Settings and edits are saved in this browser (localStorage).
 
+## Screenshots
+
+Shown with the built-in sample.
+
+![August sample loaded: calendar text on the left, totals and the filled timesheet on the right](docs/screenshots/timesheet.png)
+
 ## Private data
 
 The repo ships with demo students and rates. To use your real roster, copy `private-config.example.js` to `private-config.js` next to `index.html` and edit it (your name, rates, rules, and optionally a sample calendar). `private-config.js` is gitignored and loaded automatically if present. Use **Reset settings** after changing it.
